@@ -1,0 +1,66 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f5f2;
+  color: #26352c;
+}
+
+.encabezado {
+  background: #6b1835;
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+  border-bottom: 7px solid #27834a;
+}
+
+.encabezado h1 {
+  margin: 0;
+  font-size: 38px;
+  letter-spacing: 2px;
+}
+
+.encabezado p {
+  margin-bottom: 0;
+}
+
+.contenedor {
+  width: min(900px, 90%);
+  margin: 35px auto;
+}
+
+.tarjeta, .acerca {
+  background: white;
+  padding: 28px;
+  margin-bottom: 22px;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  color: #6b1835;
+}
+
+.boton {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 11px 18px;
+  background: #27834a;
+  color: white;
+  text-decoration: none;
+  border-radius: 7px;
+}
+
+.boton:hover {
+  background: #1d6539;
+}
+
+footer {
+  text-align: center;
+  background: #26352c;
+  color: white;
+  padding: 18px;
+}
